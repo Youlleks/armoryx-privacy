@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#080c14" />
+  <meta name="description" content="Politique de confidentialité de l'application Android ArmoryX (com.armoryx.app) — Privacy Policy of the ArmoryX Android app." />
+  <title>Politique de confidentialité — ArmoryX | Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #080c14;
+      --surface: #0e1522;
+      --surface-2: #121b2b;
+      --border: rgba(148, 163, 184, 0.12);
+      --accent: #2d7dd2;
+      --accent-soft: rgba(45, 125, 210, 0.14);
+      --accent-line: rgba(45, 125, 210, 0.35);
+      --text: #cbd5e1;
+      --text-strong: #f1f5f9;
+      --muted: #7c8aa0;
+      --warn: #f2b84b;
+      --warn-soft: rgba(242, 184, 75, 0.10);
+      --ok: #4cc38a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: radial-gradient(1200px 500px at 50% -200px, rgba(45, 125, 210, 0.18), transparent 70%), var(--bg);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Barre supérieure ─────────────────────────────── */
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(8, 12, 20, 0.88);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 860px; margin: 0 auto; padding: 12px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-mark {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, #3b8fe6, #1d5fa8);
+      display: grid; place-items: center;
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.08) inset, 0 4px 14px rgba(45,125,210,0.35);
+    }
+    .brand-mark svg { width: 17px; height: 17px; }
+    .brand-name { color: var(--text-strong); font-weight: 800; letter-spacing: 0.18em; font-size: 0.95rem; }
+
+    .lang-switch {
+      display: inline-flex; padding: 3px; border-radius: 999px;
+      background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .lang-switch button {
+      appearance: none; border: 0; background: transparent; color: var(--muted);
+      font: inherit; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em;
+      padding: 6px 14px; border-radius: 999px; cursor: pointer; min-height: 34px;
+    }
+    .lang-switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+    .lang-switch button:focus-visible { outline: 2px solid #8cc0f5; outline-offset: 2px; }
+
+    /* ── Contenu ──────────────────────────────────────── */
+    main { max-width: 860px; margin: 0 auto; padding: 36px 20px 64px; }
+    .eyebrow { color: var(--accent); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; }
+    h1 { color: var(--text-strong); font-size: clamp(1.6rem, 4.5vw, 2.2rem); line-height: 1.2; margin: 8px 0 14px; }
+    h2 {
+      color: var(--text-strong); font-size: 1.15rem; line-height: 1.35;
+      margin: 0 0 12px; display: flex; gap: 10px; align-items: baseline;
+    }
+    h2 .num { color: var(--accent); font-variant-numeric: tabular-nums; font-size: 0.95rem; min-width: 1.6em; }
+    h3 { color: #a9c9ee; font-size: 0.98rem; margin: 18px 0 6px; }
+    p { margin-bottom: 12px; }
+    ul { margin: 6px 0 14px 1.2em; }
+    li { margin-bottom: 6px; }
+    li::marker { color: var(--accent); }
+    a { color: #6fb0f0; text-underline-offset: 2px; }
+    strong { color: var(--text-strong); }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.86em; background: var(--surface-2); border: 1px solid var(--border); padding: 1px 6px; border-radius: 5px; color: #b9d6f5; word-break: break-word; }
+
+    .meta {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px;
+      margin: 18px 0 28px;
+    }
+    .meta div { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; }
+    .meta span { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); }
+    .meta b { color: var(--text-strong); font-weight: 600; font-size: 0.92rem; word-break: break-word; }
+
+    .summary {
+      background: linear-gradient(180deg, var(--accent-soft), rgba(45,125,210,0.04));
+      border: 1px solid var(--accent-line); border-radius: 16px; padding: 18px 20px; margin-bottom: 26px;
+    }
+    .summary h2 { margin-bottom: 10px; }
+    .summary ul { margin-bottom: 0; }
+
+    .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px; margin-bottom: 26px; }
+    .toc p { font-weight: 700; color: var(--text-strong); margin-bottom: 8px; }
+    .toc ol { columns: 2 240px; column-gap: 28px; margin-left: 1.3em; font-size: 0.92rem; }
+    .toc li { margin-bottom: 4px; break-inside: avoid; }
+    .toc li::marker { color: var(--muted); }
+    .toc a { color: var(--text); text-decoration: none; }
+    .toc a:hover { color: #6fb0f0; text-decoration: underline; }
+
+    section.block {
+      background: var(--surface); border: 1px solid var(--border);
+      border-left: 3px solid var(--accent-line);
+      border-radius: 14px; padding: 20px 22px; margin-bottom: 16px;
+      scroll-margin-top: 72px;
+    }
+    .note {
+      background: var(--warn-soft); border: 1px solid rgba(242,184,75,0.3); border-radius: 10px;
+      padding: 10px 14px; margin: 10px 0 14px; color: #f3dca8; font-size: 0.95rem;
+    }
+    .note strong { color: var(--warn); }
+
+    .table-wrap { overflow-x: auto; margin: 8px 0 14px; border-radius: 10px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 520px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface-2); color: var(--text-strong); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; }
+    tr:last-child td { border-bottom: 0; }
+    td:first-child { white-space: nowrap; }
+
+    footer { max-width: 860px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 0.82rem; }
+    footer hr { border: 0; border-top: 1px solid var(--border); margin-bottom: 16px; }
+
+    /* ── Bilingue : sans JavaScript, les deux langues restent visibles ── */
+    html.js[data-lang="fr"] [lang="en"].i18n,
+    html.js[data-lang="en"] [lang="fr"].i18n { display: none; }
+    html:not(.js) .lang-switch { display: none; }
+    html:not(.js) article.i18n + article.i18n { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+
+    @media (max-width: 560px) {
+      main { padding-top: 26px; }
+      section.block { padding: 16px 16px; }
+      .brand-name { font-size: 0.85rem; }
+      td:first-child { white-space: normal; }
+    }
+    @media print {
+      .topbar, .toc { display: none; }
+      body { background: #fff; color: #111; }
+      section.block, .summary, .meta div { background: #fff; border-color: #ccc; }
+      h1, h2, strong, .meta b { color: #000; }
+    }
+  </style>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var lang = null;
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var h = (location.hash || '').replace('#', '');
+        if (q === 'fr' || q === 'en') lang = q;
+        else if (h === 'fr' || h === 'en') lang = h;
+        else lang = localStorage.getItem('armoryx-privacy-lang');
+      } catch (e) {}
+      if (lang !== 'fr' && lang !== 'en') {
+        lang = (navigator.language || 'fr').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en';
+      }
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="ArmoryX">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>
+        <span class="brand-name">ARMORYX</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ══════════════════════════════ FRANÇAIS ══════════════════════════════ -->
+    <article class="i18n" lang="fr">
+      <p class="eyebrow">ArmoryX · Android</p>
+      <h1>Politique de confidentialité</h1>
+
+      <div class="meta">
+        <div><span>Application</span><b>ArmoryX</b></div>
+        <div><span>Package</span><b>com.armoryx.app</b></div>
+        <div><span>Développeur</span><b>Youlleks (Alexis Soyer)</b></div>
+        <div><span>Dernière mise à jour</span><b>8 décembre 2026</b></div>
+      </div>
+
+      <div class="summary">
+        <h2>En bref</h2>
+        <ul>
+          <li>ArmoryX fonctionne <strong>sans compte</strong> et <strong>sans serveur</strong> : vos données sont enregistrées <strong>uniquement sur votre appareil</strong>.</li>
+          <li>Le développeur <strong>n'a pas accès</strong> à vos données et n'en reçoit aucune copie.</li>
+          <li><strong>Aucune publicité</strong>, <strong>aucun outil de mesure d'audience</strong>, <strong>aucun SDK de suivi</strong>, <strong>aucun achat intégré</strong>.</li>
+          <li>Vos données ne quittent l'appareil que si <strong>vous</strong> les exportez ou les partagez, ou via la sauvegarde système Android si elle est activée sur votre appareil (voir section 9).</li>
+          <li>Les sauvegardes et exports créés par ArmoryX <strong>ne sont pas chiffrés</strong> : conservez-les en lieu sûr.</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p>Sommaire</p>
+        <ol>
+          <li><a href="#fr-1">Responsable et champ d'application</a></li>
+          <li><a href="#fr-2">Données enregistrées sur votre appareil</a></li>
+          <li><a href="#fr-3">Permissions Android</a></li>
+          <li><a href="#fr-4">Réseau et services tiers</a></li>
+          <li><a href="#fr-5">Recherche vocale</a></li>
+          <li><a href="#fr-6">Verrouillage, codes et biométrie</a></li>
+          <li><a href="#fr-7">Photos et documents</a></li>
+          <li><a href="#fr-8">Sauvegardes manuelles</a></li>
+          <li><a href="#fr-9">Sauvegarde système Android</a></li>
+          <li><a href="#fr-10">Imports et exports (ZIP, PDF, JSON)</a></li>
+          <li><a href="#fr-11">Bibliothèques et SDK utilisés</a></li>
+          <li><a href="#fr-12">Publicité et achats intégrés</a></li>
+          <li><a href="#fr-13">Conservation et suppression</a></li>
+          <li><a href="#fr-14">Sécurité et limites</a></li>
+          <li><a href="#fr-15">Vos droits (RGPD)</a></li>
+          <li><a href="#fr-16">Mineurs</a></li>
+          <li><a href="#fr-17">Modifications</a></li>
+          <li><a href="#fr-18">Contact</a></li>
+        </ol>
+      </nav>
+
+      <section class="block" id="fr-1">
+        <h2><span class="num">1.</span>Responsable et champ d'application</h2>
+        <p>La présente politique s'applique à l'application Android <strong>ArmoryX</strong> (identifiant <code>com.armoryx.app</code>), éditée par <strong>Youlleks (Alexis Soyer)</strong>, développeur indépendant, joignable à l'adresse <a href="mailto:support.armoryx@gmail.com">support.armoryx@gmail.com</a>.</p>
+        <p>ArmoryX est un outil personnel de gestion d'inventaire (armes, munitions, équipements, rangements), de suivi de séances de tir, d'entretien et de documents. Les données que vous saisissez sont traitées <strong>localement sur votre appareil</strong>, sous votre seul contrôle. Le développeur ne les collecte pas, ne les reçoit pas et ne peut pas les consulter.</p>
+        <p>Le développeur n'agit comme responsable de traitement au sens du RGPD que pour les échanges que vous initiez avec le support par e-mail (voir section 15).</p>
+      </section>
+
+      <section class="block" id="fr-2">
+        <h2><span class="num">2.</span>Données enregistrées sur votre appareil</h2>
+        <p>Selon l'usage que vous en faites, ArmoryX enregistre les informations suivantes, <strong>uniquement sur votre appareil</strong> :</p>
+        <ul>
+          <li><strong>Inventaire</strong> : nom, catégorie, marque, modèle, calibre, quantité, état, statut, catégorie légale, numéro de série, prix et date d'achat, lieu d'achat, valeur estimée, emplacement de rangement, caractéristiques techniques, étiquettes, collections, notes, objets archivés ;</li>
+          <li><strong>Photos et documents</strong> associés aux objets (factures, certificats, etc.) ;</li>
+          <li><strong>Rangements sécurisés</strong> (coffres, armoires) : niveau de sécurité, objet lié, notes et, si vous le saisissez, le <strong>code d'ouverture</strong> ;</li>
+          <li><strong>Mon Stand</strong> : séances de tir (date, discipline, lieu, arme utilisée, distance, nombre de tirs, score, groupement, météo, ressenti, notes, photos), objectifs et badges ;</li>
+          <li><strong>Entretien</strong> : historique de maintenance, rappels, nombre de coups ;</li>
+          <li><strong>Journal d'activité</strong> interne à l'application (ajouts, séances, archivages, sauvegardes…) ;</li>
+          <li><strong>Profil tireur</strong> facultatif : nom, club, numéro d'adhérent ;</li>
+          <li><strong>Documents personnels</strong> facultatifs : licence de tir, permis de chasser, assurance, carte de club, certificat médical, autorisations — avec numéro, dates de délivrance et d'expiration, organisme, notes et fichier joint ;</li>
+          <li><strong>Paramètres</strong> : langue, devise, affichage, sections d'accueil, fréquence du rappel de sauvegarde, réglages de verrouillage, date de la dernière sauvegarde.</li>
+        </ul>
+        <p>Ces données sont stockées dans l'espace de stockage interne et privé de l'application (base IndexedDB et stockage local de la WebView), inaccessible aux autres applications dans le fonctionnement normal d'Android.</p>
+        <div class="note"><strong>À savoir :</strong> ArmoryX ne chiffre pas lui-même ces données. Elles bénéficient de l'isolement des applications et, le cas échéant, du chiffrement de stockage fourni par Android sur votre appareil.</div>
+      </section>
+
+      <section class="block" id="fr-3">
+        <h2><span class="num">3.</span>Permissions Android</h2>
+        <p>L'application déclare uniquement les permissions suivantes :</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Permission</th><th>Utilisation</th></tr></thead>
+            <tbody>
+              <tr><td><code>INTERNET</code></td><td>Déclarée par le framework Capacitor sur lequel repose l'application. ArmoryX n'envoie aucune donnée à un serveur du développeur ou d'un tiers (voir section 4).</td></tr>
+              <tr><td><code>RECORD_AUDIO</code></td><td>Recherche vocale, demandée uniquement lorsque vous appuyez sur le bouton micro. Facultative.</td></tr>
+              <tr><td><code>USE_BIOMETRIC</code><br><code>USE_FINGERPRINT</code></td><td>Déverrouillage facultatif par empreinte digitale via le système Android.</td></tr>
+              <tr><td><code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>Permission technique interne ajoutée automatiquement par la bibliothèque AndroidX. Elle ne donne accès à aucune donnée.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>ArmoryX <strong>ne demande pas</strong> l'accès à l'appareil photo, à la localisation, aux contacts, au téléphone, aux SMS, au calendrier, aux notifications ni à l'ensemble du stockage. Vous pouvez retirer la permission micro à tout moment dans les paramètres Android, sans effet sur le reste de l'application.</p>
+      </section>
+
+      <section class="block" id="fr-4">
+        <h2><span class="num">4.</span>Réseau et services tiers</h2>
+        <p>ArmoryX fonctionne hors ligne. L'application n'effectue <strong>aucune requête réseau</strong> vers des serveurs du développeur ou de tiers : pas de compte, pas de synchronisation cloud, pas de télémétrie, pas de rapport de plantage, pas de contenu chargé depuis Internet.</p>
+        <p>Des données peuvent toutefois être traitées par des services tiers dans les cas suivants, <strong>tous indépendants du développeur</strong> :</p>
+        <ul>
+          <li><strong>Recherche vocale</strong> : le service de reconnaissance vocale de votre appareil (voir section 5) ;</li>
+          <li><strong>Sauvegarde système Android</strong>, si elle est activée sur votre appareil (voir section 9) ;</li>
+          <li><strong>Applications que vous choisissez</strong> pour ouvrir ou partager un fichier (lecteur PDF, Google Drive, messagerie, e-mail…) (voir sections 8 et 10).</li>
+        </ul>
+        <p>Ces services sont soumis à leurs propres politiques de confidentialité.</p>
+      </section>
+
+      <section class="block" id="fr-5">
+        <h2><span class="num">5.</span>Recherche vocale</h2>
+        <ul>
+          <li>Elle ne s'active <strong>que lorsque vous appuyez</strong> sur le bouton micro de la barre de recherche ; l'autorisation du micro vous est alors demandée par Android.</li>
+          <li>La reconnaissance est effectuée par le <strong>service de reconnaissance vocale fourni par votre appareil</strong> (souvent Google). Selon l'appareil et ses réglages, l'audio peut être traité localement ou envoyé à ce fournisseur, conformément à sa propre politique.</li>
+          <li>ArmoryX <strong>n'enregistre pas et ne conserve pas l'audio</strong>. L'application reçoit uniquement le texte reconnu, qui est placé dans le champ de recherche.</li>
+          <li>Le dernier texte de recherche peut figurer dans les paramètres enregistrés lors d'une sauvegarde manuelle.</li>
+        </ul>
+        <p>La recherche vocale est facultative ; si elle n'est pas prise en charge par votre appareil, le bouton n'est pas proposé.</p>
+      </section>
+
+      <section class="block" id="fr-6">
+        <h2><span class="num">6.</span>Verrouillage, codes et biométrie</h2>
+        <h3>Code PIN / mot de passe</h3>
+        <ul>
+          <li>Le verrouillage de l'application est facultatif et peut être désactivé dans les paramètres.</li>
+          <li>Votre PIN ou mot de passe n'est pas enregistré en clair : seule une empreinte (hachage simple) est conservée dans le stockage local de l'application. Ce hachage sert à la vérification ; il ne s'agit pas d'un chiffrement de vos données.</li>
+          <li>Après 5 tentatives incorrectes, la saisie est bloquée pendant 30 secondes. Un verrouillage automatique après une durée d'inactivité réglable est proposé.</li>
+          <li>Le PIN et le mot de passe ne sont pas inclus dans les sauvegardes.</li>
+        </ul>
+        <h3>Biométrie</h3>
+        <ul>
+          <li>Le déverrouillage par empreinte digitale utilise l'interface biométrique <strong>du système Android</strong>. ArmoryX <strong>n'a jamais accès</strong> à vos empreintes ni à aucune donnée biométrique : l'application reçoit seulement un résultat « succès » ou « échec ».</li>
+          <li>Il n'est proposé que si votre appareil dispose d'une biométrie compatible et après la création d'un PIN ou d'un mot de passe.</li>
+        </ul>
+        <h3>Codes des rangements sécurisés</h3>
+        <ul>
+          <li>Si vous enregistrez le code d'un coffre, il est masqué à l'écran et son affichage requiert votre PIN, votre mot de passe ou votre empreinte lorsque le verrouillage est activé.</li>
+        </ul>
+        <div class="note"><strong>Important :</strong> ce masquage est une protection de l'affichage. Ces codes sont conservés <strong>non chiffrés</strong> dans le stockage de l'application et figurent <strong>en clair</strong> dans les sauvegardes manuelles (section 8). Le verrouillage d'ArmoryX protège l'accès à l'interface de l'application ; il ne chiffre pas les données.</div>
+      </section>
+
+      <section class="block" id="fr-7">
+        <h2><span class="num">7.</span>Photos et documents</h2>
+        <ul>
+          <li>Les photos (objets, séances) et les documents (PDF, JPEG, PNG, WebP) sont ajoutés <strong>uniquement à votre initiative</strong>, via le sélecteur de fichiers d'Android. L'application n'accède qu'aux fichiers que vous sélectionnez.</li>
+          <li>Une copie est enregistrée dans le stockage interne de l'application. Les photos sont redimensionnées et compressées, et des miniatures sont générées pour l'affichage.</li>
+          <li>ArmoryX ne demande pas la permission appareil photo et ne parcourt pas votre galerie.</li>
+          <li>Pour consulter un PDF dans une autre application, une copie temporaire est placée dans le cache de l'application puis ouverte dans l'application que vous choisissez.</li>
+        </ul>
+      </section>
+
+      <section class="block" id="fr-8">
+        <h2><span class="num">8.</span>Sauvegardes manuelles</h2>
+        <p>ArmoryX ne réalise <strong>aucune sauvegarde automatique</strong> de son propre chef. Les sauvegardes sont créées lorsque vous les lancez ; un rappel, dont vous choisissez la fréquence (ou que vous pouvez désactiver), peut vous y inviter dans l'application.</p>
+        <h3>Sauvegarde dans un dossier</h3>
+        <ul>
+          <li>La sauvegarde est écrite dans le dossier partagé <code>Documents/Mon-Armurerie/backups/</code> de votre appareil.</li>
+          <li>Elle contient <strong>l'ensemble de vos données</strong> : inventaire, photos, documents, séances, entretien, journal, profil, documents personnels, codes des rangements sécurisés et paramètres.</li>
+          <li>Ce dossier est <strong>accessible</strong> depuis un gestionnaire de fichiers, un ordinateur relié en USB et par les applications disposant d'un accès étendu au stockage. Il <strong>n'est pas supprimé</strong> lors de la désinstallation d'ArmoryX.</li>
+          <li>Vous pouvez consulter et supprimer vos sauvegardes depuis le gestionnaire de sauvegardes de l'application.</li>
+        </ul>
+        <h3>Partage d'une sauvegarde ZIP</h3>
+        <ul>
+          <li>À votre demande, une sauvegarde peut être regroupée en un fichier ZIP, créé dans le cache de l'application, puis proposé à l'application de votre choix (stockage en ligne, e-mail, messagerie, Bluetooth…).</li>
+          <li>Une fois transmis, ce fichier est soumis aux conditions du service destinataire. Le développeur n'y a pas accès.</li>
+        </ul>
+        <div class="note"><strong>Les sauvegardes ne sont ni chiffrées ni protégées par mot de passe.</strong> Toute personne qui y accède peut en lire le contenu. Conservez-les dans un endroit sûr.</div>
+      </section>
+
+      <section class="block" id="fr-9">
+        <h2><span class="num">9.</span>Sauvegarde système Android</h2>
+        <p>L'application autorise la fonction de sauvegarde intégrée d'Android. Si la sauvegarde est activée dans les paramètres de votre appareil ou de votre compte Google, Android peut inclure les données d'ArmoryX dans la sauvegarde de l'appareil gérée par Google, ou les transférer lors d'une migration vers un nouvel appareil.</p>
+        <p>Ce service est fourni et géré par Google, selon ses propres conditions ; le développeur n'a pas accès à ces sauvegardes. Vous pouvez désactiver cette fonction dans les paramètres Android (rubrique Sauvegarde / Google).</p>
+      </section>
+
+      <section class="block" id="fr-10">
+        <h2><span class="num">10.</span>Imports et exports (ZIP, PDF, JSON)</h2>
+        <ul>
+          <li><strong>Exports PDF</strong> : fiche d'un objet, sélection d'objets, inventaire complet, statistiques, séances Mon Stand, documents. Ils peuvent contenir des informations sensibles (numéros de série, valeurs, emplacements).</li>
+          <li><strong>Exports JSON</strong> : objet, sélection d'objets, séances Mon Stand.</li>
+          <li>Ces fichiers sont enregistrés dans le dossier partagé <code>Documents/Mon-Armurerie/</code>, ne sont pas chiffrés, restent sur l'appareil après désinstallation et peuvent être ouverts dans l'application de votre choix.</li>
+          <li><strong>Import / restauration</strong> : vous pouvez restaurer une sauvegarde de dossier ou importer un fichier ZIP que vous sélectionnez. Le traitement est effectué entièrement sur l'appareil. Une restauration remplace les données actuelles de l'application.</li>
+        </ul>
+      </section>
+
+      <section class="block" id="fr-11">
+        <h2><span class="num">11.</span>Bibliothèques et SDK utilisés</h2>
+        <p>ArmoryX n'intègre <strong>aucun SDK publicitaire, analytique, de suivi ou de rapport d'erreurs</strong> (pas de Firebase, Google Analytics, AdMob, Crashlytics, etc.). Les bibliothèques utilisées fonctionnent localement :</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Composant</th><th>Rôle</th></tr></thead>
+            <tbody>
+              <tr><td>Capacitor (Core, Android, App)</td><td>Exécution de l'application sur Android</td></tr>
+              <tr><td>Capacitor Filesystem</td><td>Écriture et lecture des sauvegardes et exports</td></tr>
+              <tr><td>Capacitor File Opener</td><td>Ouverture d'un fichier dans l'application de votre choix</td></tr>
+              <tr><td>cordova-plugin-fingerprint-aio</td><td>Accès à l'interface biométrique Android</td></tr>
+              <tr><td>jsPDF</td><td>Génération des PDF sur l'appareil</td></tr>
+              <tr><td>fflate</td><td>Création et lecture des fichiers ZIP sur l'appareil</td></tr>
+              <tr><td>React, Lucide</td><td>Interface et icônes</td></tr>
+              <tr><td>AndroidX</td><td>Bibliothèques système Android</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block" id="fr-12">
+        <h2><span class="num">12.</span>Publicité et achats intégrés</h2>
+        <p>ArmoryX ne contient <strong>aucune publicité</strong> et <strong>aucun achat intégré</strong> ni abonnement. Aucune donnée de paiement n'est traitée par l'application.</p>
+      </section>
+
+      <section class="block" id="fr-13">
+        <h2><span class="num">13.</span>Conservation et suppression</h2>
+        <p>Vos données sont conservées sur votre appareil tant que vous ne les supprimez pas. Vous en gardez le contrôle total :</p>
+        <ul>
+          <li><strong>Suppression ciblée</strong> : objets, séances, entretiens, documents, rangements et sauvegardes peuvent être supprimés depuis l'application. L'<em>archivage</em> d'un objet ne le supprime pas.</li>
+          <li><strong>Suppression totale des données de l'application</strong> : Paramètres Android › Applications › ArmoryX › Stockage › <em>Effacer les données</em>, ou désinstallation de l'application.</li>
+          <li><strong>Fichiers partagés</strong> : les sauvegardes et exports du dossier <code>Documents/Mon-Armurerie/</code> ne sont pas effacés par la désinstallation ; supprimez-les depuis le gestionnaire de sauvegardes ou un gestionnaire de fichiers.</li>
+          <li><strong>Copies transmises</strong> : les fichiers que vous avez partagés ou envoyés vers d'autres services doivent être supprimés auprès de ces services.</li>
+          <li><strong>Sauvegarde Google</strong> : gérée depuis les paramètres de votre appareil ou de votre compte Google.</li>
+        </ul>
+        <p>Les e-mails adressés au support sont conservés le temps nécessaire au traitement de votre demande et à son suivi, puis supprimés. Vous pouvez demander leur suppression à tout moment.</p>
+      </section>
+
+      <section class="block" id="fr-14">
+        <h2><span class="num">14.</span>Sécurité et limites</h2>
+        <p>Mesures effectivement en place :</p>
+        <ul>
+          <li>Aucune transmission de vos données vers des serveurs ;</li>
+          <li>Stockage dans l'espace privé de l'application (isolement Android) ;</li>
+          <li>Verrouillage facultatif par PIN, mot de passe ou empreinte, avec blocage temporaire après 5 échecs et verrouillage automatique réglable ;</li>
+          <li>Masquage des codes de coffres à l'écran.</li>
+        </ul>
+        <p>Limites à connaître : les données ne sont pas chiffrées par l'application, et les sauvegardes et exports sont des fichiers non chiffrés. Nous vous recommandons d'activer le verrouillage de l'écran de votre appareil, de garder Android à jour et de conserver vos sauvegardes en lieu sûr.</p>
+      </section>
+
+      <section class="block" id="fr-15">
+        <h2><span class="num">15.</span>Vos droits (RGPD)</h2>
+        <p><strong>Données de l'application</strong> : le développeur ne détenant aucune de vos données, vous exercez directement vos droits depuis l'appareil — accès et rectification dans l'application, effacement (section 13), portabilité via les exports et sauvegardes (section 10).</p>
+        <p><strong>Échanges avec le support</strong> : si vous écrivez à <a href="mailto:support.armoryx@gmail.com">support.armoryx@gmail.com</a>, le développeur traite votre adresse e-mail et le contenu de votre message dans le seul but de vous répondre (base légale : intérêt légitime à traiter votre demande, art. 6.1.f RGPD). Ces messages ne sont ni vendus ni utilisés à des fins commerciales. La messagerie est hébergée par Google (Gmail), qui agit en tant que prestataire.</p>
+        <p>Vous disposez des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité, que vous pouvez exercer en écrivant à l'adresse ci-dessus. Vous pouvez également introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>) ou de l'autorité de protection des données de votre pays.</p>
+      </section>
+
+      <section class="block" id="fr-16">
+        <h2><span class="num">16.</span>Mineurs</h2>
+        <p>ArmoryX est destiné aux personnes majeures (18 ans et plus). L'application ne s'adresse pas aux enfants et le développeur ne collecte sciemment aucune donnée les concernant.</p>
+      </section>
+
+      <section class="block" id="fr-17">
+        <h2><span class="num">17.</span>Modifications</h2>
+        <p>Cette politique peut être mise à jour, notamment lors de l'évolution des fonctionnalités de l'application. La version en vigueur est publiée à cette adresse, avec sa date de dernière mise à jour. En cas de changement important dans le traitement des données, il sera signalé dans l'application ou dans la fiche Google Play.</p>
+      </section>
+
+      <section class="block" id="fr-18">
+        <h2><span class="num">18.</span>Contact</h2>
+        <p>Pour toute question relative à cette politique ou à vos données :<br>
+          <strong>Youlleks (Alexis Soyer)</strong> — <a href="mailto:support.armoryx@gmail.com">support.armoryx@gmail.com</a></p>
+      </section>
+    </article>
+
+    <!-- ══════════════════════════════ ENGLISH ══════════════════════════════ -->
+    <article class="i18n" lang="en">
+      <p class="eyebrow">ArmoryX · Android</p>
+      <h1>Privacy Policy</h1>
+
+      <div class="meta">
+        <div><span>App</span><b>ArmoryX</b></div>
+        <div><span>Package</span><b>com.armoryx.app</b></div>
+        <div><span>Developer</span><b>Youlleks (Alexis Soyer)</b></div>
+        <div><span>Last updated</span><b>December 8, 2026</b></div>
+      </div>
+
+      <div class="summary">
+        <h2>At a glance</h2>
+        <ul>
+          <li>ArmoryX works <strong>without an account</strong> and <strong>without servers</strong>: your data is stored <strong>only on your device</strong>.</li>
+          <li>The developer has <strong>no access</strong> to your data and receives no copy of it.</li>
+          <li><strong>No ads</strong>, <strong>no analytics</strong>, <strong>no tracking SDK</strong>, <strong>no in-app purchases</strong>.</li>
+          <li>Your data only leaves the device if <strong>you</strong> export or share it, or through Android system backup if it is enabled on your device (see section 9).</li>
+          <li>Backups and exports created by ArmoryX are <strong>not encrypted</strong>: keep them somewhere safe.</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="Contents">
+        <p>Contents</p>
+        <ol>
+          <li><a href="#en-1">Controller and scope</a></li>
+          <li><a href="#en-2">Data stored on your device</a></li>
+          <li><a href="#en-3">Android permissions</a></li>
+          <li><a href="#en-4">Network and third-party services</a></li>
+          <li><a href="#en-5">Voice search</a></li>
+          <li><a href="#en-6">App lock, codes and biometrics</a></li>
+          <li><a href="#en-7">Photos and documents</a></li>
+          <li><a href="#en-8">Manual backups</a></li>
+          <li><a href="#en-9">Android system backup</a></li>
+          <li><a href="#en-10">Imports and exports (ZIP, PDF, JSON)</a></li>
+          <li><a href="#en-11">Libraries and SDKs</a></li>
+          <li><a href="#en-12">Ads and in-app purchases</a></li>
+          <li><a href="#en-13">Retention and deletion</a></li>
+          <li><a href="#en-14">Security and limitations</a></li>
+          <li><a href="#en-15">Your rights (GDPR)</a></li>
+          <li><a href="#en-16">Minors</a></li>
+          <li><a href="#en-17">Changes</a></li>
+          <li><a href="#en-18">Contact</a></li>
+        </ol>
+      </nav>
+
+      <section class="block" id="en-1">
+        <h2><span class="num">1.</span>Controller and scope</h2>
+        <p>This policy applies to the Android app <strong>ArmoryX</strong> (package <code>com.armoryx.app</code>), published by <strong>Youlleks (Alexis Soyer)</strong>, independent developer, reachable at <a href="mailto:support.armoryx@gmail.com">support.armoryx@gmail.com</a>.</p>
+        <p>ArmoryX is a personal tool for managing an inventory (firearms, ammunition, equipment, storage), shooting sessions, maintenance and documents. The data you enter is processed <strong>locally on your device</strong>, under your sole control. The developer does not collect it, does not receive it and cannot view it.</p>
+        <p>The developer acts as a data controller under the GDPR only for the email exchanges you initiate with support (see section 15).</p>
+      </section>
+
+      <section class="block" id="en-2">
+        <h2><span class="num">2.</span>Data stored on your device</h2>
+        <p>Depending on how you use it, ArmoryX stores the following information, <strong>only on your device</strong>:</p>
+        <ul>
+          <li><strong>Inventory</strong>: name, category, brand, model, caliber, quantity, condition, status, legal category, serial number, purchase price and date, place of purchase, estimated value, storage location, technical specifications, tags, collections, notes, archived items;</li>
+          <li><strong>Photos and documents</strong> attached to items (invoices, certificates, etc.);</li>
+          <li><strong>Secure storage</strong> (safes, cabinets): security level, linked item, notes and, if you enter it, the <strong>opening code</strong>;</li>
+          <li><strong>My Range</strong>: shooting sessions (date, discipline, place, firearm used, distance, number of shots, score, grouping, weather, feeling, notes, photos), goals and badges;</li>
+          <li><strong>Maintenance</strong>: maintenance history, reminders, round count;</li>
+          <li>In-app <strong>activity log</strong> (additions, sessions, archiving, backups…);</li>
+          <li>Optional <strong>shooter profile</strong>: name, club, membership number;</li>
+          <li>Optional <strong>personal documents</strong>: shooting licence, hunting permit, insurance, club card, medical certificate, authorisations — with number, issue and expiry dates, issuing body, notes and attached file;</li>
+          <li><strong>Settings</strong>: language, currency, display, home sections, backup reminder frequency, lock settings, date of last backup.</li>
+        </ul>
+        <p>This data is stored in the app's private internal storage (IndexedDB database and WebView local storage), which other apps cannot access under normal Android operation.</p>
+        <div class="note"><strong>Please note:</strong> ArmoryX does not encrypt this data itself. It benefits from Android app sandboxing and, where applicable, the storage encryption provided by Android on your device.</div>
+      </section>
+
+      <section class="block" id="en-3">
+        <h2><span class="num">3.</span>Android permissions</h2>
+        <p>The app declares only the following permissions:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+            <tbody>
+              <tr><td><code>INTERNET</code></td><td>Declared by the Capacitor framework the app is built on. ArmoryX does not send any data to developer or third-party servers (see section 4).</td></tr>
+              <tr><td><code>RECORD_AUDIO</code></td><td>Voice search, requested only when you tap the microphone button. Optional.</td></tr>
+              <tr><td><code>USE_BIOMETRIC</code><br><code>USE_FINGERPRINT</code></td><td>Optional fingerprint unlock through the Android system.</td></tr>
+              <tr><td><code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>Internal technical permission added automatically by the AndroidX library. It grants access to no data.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>ArmoryX <strong>does not request</strong> access to the camera, location, contacts, phone, SMS, calendar, notifications or full storage. You can revoke the microphone permission at any time in Android settings without affecting the rest of the app.</p>
+      </section>
+
+      <section class="block" id="en-4">
+        <h2><span class="num">4.</span>Network and third-party services</h2>
+        <p>ArmoryX works offline. The app makes <strong>no network requests</strong> to developer or third-party servers: no account, no cloud sync, no telemetry, no crash reporting, no content loaded from the Internet.</p>
+        <p>Data may however be processed by third-party services in the following cases, <strong>all independent of the developer</strong>:</p>
+        <ul>
+          <li><strong>Voice search</strong>: your device's speech recognition service (see section 5);</li>
+          <li><strong>Android system backup</strong>, if enabled on your device (see section 9);</li>
+          <li><strong>Apps you choose</strong> to open or share a file (PDF reader, Google Drive, messaging, email…) (see sections 8 and 10).</li>
+        </ul>
+        <p>These services are governed by their own privacy policies.</p>
+      </section>
+
+      <section class="block" id="en-5">
+        <h2><span class="num">5.</span>Voice search</h2>
+        <ul>
+          <li>It is activated <strong>only when you tap</strong> the microphone button in the search bar; Android then asks for microphone permission.</li>
+          <li>Recognition is performed by the <strong>speech recognition service provided by your device</strong> (often Google). Depending on the device and its settings, audio may be processed locally or sent to that provider, under its own policy.</li>
+          <li>ArmoryX <strong>does not record or keep any audio</strong>. The app only receives the recognised text, which is placed in the search field.</li>
+          <li>The last search text may be included in the settings saved in a manual backup.</li>
+        </ul>
+        <p>Voice search is optional; if your device does not support it, the button is not shown.</p>
+      </section>
+
+      <section class="block" id="en-6">
+        <h2><span class="num">6.</span>App lock, codes and biometrics</h2>
+        <h3>PIN / password</h3>
+        <ul>
+          <li>The app lock is optional and can be turned off in settings.</li>
+          <li>Your PIN or password is not stored in plain text: only a fingerprint (simple hash) is kept in the app's local storage. This hash is used for verification; it is not encryption of your data.</li>
+          <li>After 5 incorrect attempts, entry is blocked for 30 seconds. Automatic locking after a configurable period of inactivity is available.</li>
+          <li>The PIN and password are not included in backups.</li>
+        </ul>
+        <h3>Biometrics</h3>
+        <ul>
+          <li>Fingerprint unlock uses the <strong>Android system</strong> biometric prompt. ArmoryX <strong>never has access</strong> to your fingerprints or any biometric data: the app only receives a “success” or “failure” result.</li>
+          <li>It is offered only if your device has compatible biometrics and after a PIN or password has been created.</li>
+        </ul>
+        <h3>Secure storage codes</h3>
+        <ul>
+          <li>If you save a safe's code, it is hidden on screen and revealing it requires your PIN, password or fingerprint when the app lock is enabled.</li>
+        </ul>
+        <div class="note"><strong>Important:</strong> this masking protects the display only. These codes are stored <strong>unencrypted</strong> in the app's storage and appear <strong>in plain text</strong> in manual backups (section 8). The ArmoryX lock protects access to the app's interface; it does not encrypt data.</div>
+      </section>
+
+      <section class="block" id="en-7">
+        <h2><span class="num">7.</span>Photos and documents</h2>
+        <ul>
+          <li>Photos (items, sessions) and documents (PDF, JPEG, PNG, WebP) are added <strong>only at your initiative</strong>, through the Android file picker. The app only accesses the files you select.</li>
+          <li>A copy is saved in the app's internal storage. Photos are resized and compressed, and thumbnails are generated for display.</li>
+          <li>ArmoryX does not request camera permission and does not browse your gallery.</li>
+          <li>To view a PDF in another app, a temporary copy is placed in the app's cache and opened in the app you choose.</li>
+        </ul>
+      </section>
+
+      <section class="block" id="en-8">
+        <h2><span class="num">8.</span>Manual backups</h2>
+        <p>ArmoryX does <strong>not perform automatic backups</strong> on its own. Backups are created when you start them; an in-app reminder, whose frequency you choose (or which you can turn off), may prompt you.</p>
+        <h3>Folder backup</h3>
+        <ul>
+          <li>The backup is written to the shared folder <code>Documents/Mon-Armurerie/backups/</code> on your device.</li>
+          <li>It contains <strong>all your data</strong>: inventory, photos, documents, sessions, maintenance, activity log, profile, personal documents, secure storage codes and settings.</li>
+          <li>This folder is <strong>accessible</strong> from a file manager, from a computer connected via USB and by apps with broad storage access. It is <strong>not deleted</strong> when ArmoryX is uninstalled.</li>
+          <li>You can view and delete your backups from the app's backup manager.</li>
+        </ul>
+        <h3>Sharing a ZIP backup</h3>
+        <ul>
+          <li>On request, a backup can be packed into a ZIP file, created in the app's cache, then handed to the app of your choice (cloud storage, email, messaging, Bluetooth…).</li>
+          <li>Once sent, this file is subject to the terms of the receiving service. The developer has no access to it.</li>
+        </ul>
+        <div class="note"><strong>Backups are neither encrypted nor password-protected.</strong> Anyone who can access them can read their contents. Keep them in a safe place.</div>
+      </section>
+
+      <section class="block" id="en-9">
+        <h2><span class="num">9.</span>Android system backup</h2>
+        <p>The app allows Android's built-in backup feature. If backup is enabled in your device or Google account settings, Android may include ArmoryX data in the device backup managed by Google, or transfer it when you migrate to a new device.</p>
+        <p>This service is provided and managed by Google under its own terms; the developer has no access to these backups. You can turn this feature off in Android settings (Backup / Google section).</p>
+      </section>
+
+      <section class="block" id="en-10">
+        <h2><span class="num">10.</span>Imports and exports (ZIP, PDF, JSON)</h2>
+        <ul>
+          <li><strong>PDF exports</strong>: item sheet, item selection, full inventory, statistics, My Range sessions, documents. They may contain sensitive information (serial numbers, values, locations).</li>
+          <li><strong>JSON exports</strong>: item, item selection, My Range sessions.</li>
+          <li>These files are saved in the shared folder <code>Documents/Mon-Armurerie/</code>, are not encrypted, remain on the device after uninstalling and can be opened in the app of your choice.</li>
+          <li><strong>Import / restore</strong>: you can restore a folder backup or import a ZIP file you select. Processing takes place entirely on the device. A restore replaces the app's current data.</li>
+        </ul>
+      </section>
+
+      <section class="block" id="en-11">
+        <h2><span class="num">11.</span>Libraries and SDKs</h2>
+        <p>ArmoryX includes <strong>no advertising, analytics, tracking or crash-reporting SDK</strong> (no Firebase, Google Analytics, AdMob, Crashlytics, etc.). The libraries used run locally:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Component</th><th>Purpose</th></tr></thead>
+            <tbody>
+              <tr><td>Capacitor (Core, Android, App)</td><td>Running the app on Android</td></tr>
+              <tr><td>Capacitor Filesystem</td><td>Writing and reading backups and exports</td></tr>
+              <tr><td>Capacitor File Opener</td><td>Opening a file in the app of your choice</td></tr>
+              <tr><td>cordova-plugin-fingerprint-aio</td><td>Access to the Android biometric prompt</td></tr>
+              <tr><td>jsPDF</td><td>On-device PDF generation</td></tr>
+              <tr><td>fflate</td><td>On-device ZIP creation and reading</td></tr>
+              <tr><td>React, Lucide</td><td>User interface and icons</td></tr>
+              <tr><td>AndroidX</td><td>Android system libraries</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block" id="en-12">
+        <h2><span class="num">12.</span>Ads and in-app purchases</h2>
+        <p>ArmoryX contains <strong>no ads</strong> and <strong>no in-app purchases</strong> or subscriptions. No payment data is processed by the app.</p>
+      </section>
+
+      <section class="block" id="en-13">
+        <h2><span class="num">13.</span>Retention and deletion</h2>
+        <p>Your data is kept on your device until you delete it. You remain in full control:</p>
+        <ul>
+          <li><strong>Selective deletion</strong>: items, sessions, maintenance entries, documents, storage entries and backups can be deleted in the app. <em>Archiving</em> an item does not delete it.</li>
+          <li><strong>Deleting all app data</strong>: Android Settings › Apps › ArmoryX › Storage › <em>Clear data</em>, or uninstall the app.</li>
+          <li><strong>Shared files</strong>: backups and exports in <code>Documents/Mon-Armurerie/</code> are not removed on uninstall; delete them from the backup manager or a file manager.</li>
+          <li><strong>Copies sent elsewhere</strong>: files you have shared or sent to other services must be deleted with those services.</li>
+          <li><strong>Google backup</strong>: managed from your device or Google account settings.</li>
+        </ul>
+        <p>Emails sent to support are kept for as long as needed to handle and follow up on your request, then deleted. You can ask for their deletion at any time.</p>
+      </section>
+
+      <section class="block" id="en-14">
+        <h2><span class="num">14.</span>Security and limitations</h2>
+        <p>Measures actually in place:</p>
+        <ul>
+          <li>No transmission of your data to servers;</li>
+          <li>Storage in the app's private space (Android sandboxing);</li>
+          <li>Optional lock with PIN, password or fingerprint, temporary lockout after 5 failures and configurable auto-lock;</li>
+          <li>On-screen masking of safe codes.</li>
+        </ul>
+        <p>Limitations to be aware of: data is not encrypted by the app, and backups and exports are unencrypted files. We recommend enabling your device's screen lock, keeping Android up to date and keeping your backups somewhere safe.</p>
+      </section>
+
+      <section class="block" id="en-15">
+        <h2><span class="num">15.</span>Your rights (GDPR)</h2>
+        <p><strong>App data</strong>: since the developer holds none of your data, you exercise your rights directly on your device — access and rectification in the app, erasure (section 13), portability through exports and backups (section 10).</p>
+        <p><strong>Support exchanges</strong>: if you write to <a href="mailto:support.armoryx@gmail.com">support.armoryx@gmail.com</a>, the developer processes your email address and message content solely to reply to you (legal basis: legitimate interest in handling your request, Art. 6(1)(f) GDPR). These messages are never sold or used for marketing. The mailbox is hosted by Google (Gmail), acting as a service provider.</p>
+        <p>You have the rights of access, rectification, erasure, restriction, objection and portability, which you can exercise by writing to the address above. You may also lodge a complaint with the French data protection authority, the CNIL (<a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>), or with the authority in your country.</p>
+      </section>
+
+      <section class="block" id="en-16">
+        <h2><span class="num">16.</span>Minors</h2>
+        <p>ArmoryX is intended for adults (18 years and over). The app is not directed at children and the developer does not knowingly collect any data about them.</p>
+      </section>
+
+      <section class="block" id="en-17">
+        <h2><span class="num">17.</span>Changes</h2>
+        <p>This policy may be updated, in particular as the app's features evolve. The current version is published at this address together with its last-updated date. Any significant change in how data is handled will be indicated in the app or on its Google Play listing.</p>
+      </section>
+
+      <section class="block" id="en-18">
+        <h2><span class="num">18.</span>Contact</h2>
+        <p>For any question about this policy or your data:<br>
+          <strong>Youlleks (Alexis Soyer)</strong> — <a href="mailto:support.armoryx@gmail.com">support.armoryx@gmail.com</a></p>
+      </section>
+    </article>
+
+  </main>
+
+  <footer>
+    <hr />
+    <p class="i18n" lang="fr">Cette politique s'applique à l'application Android ArmoryX (com.armoryx.app) distribuée sur Google Play. En cas de divergence entre les versions, la version française prévaut.</p>
+    <p class="i18n" lang="en">This policy applies to the ArmoryX Android app (com.armoryx.app) distributed on Google Play. In case of discrepancy between versions, the French version prevails.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll('[data-set-lang]');
+      function apply(lang) {
+        root.setAttribute('data-lang', lang);
+        root.setAttribute('lang', lang);
+        document.title = lang === 'fr'
+          ? 'Politique de confidentialité — ArmoryX'
+          : 'Privacy Policy — ArmoryX';
+        for (var i = 0; i < buttons.length; i++) {
+          buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-set-lang') === lang));
+        }
+      }
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].addEventListener('click', function () {
+          var lang = this.getAttribute('data-set-lang');
+          try { localStorage.setItem('armoryx-privacy-lang', lang); } catch (e) {}
+          apply(lang);
+          window.scrollTo(0, 0);
+        });
+      }
+      apply(root.getAttribute('data-lang') || 'fr');
+    })();
+  </script>
+</body>
+</html>
